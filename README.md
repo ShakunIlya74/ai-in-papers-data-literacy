@@ -2,8 +2,7 @@
 How far has AI-assisted writing spread across scientific domains and how is it perceived?
 
 # Datasets
-– arXiv, bioRxiv, medRxiv and ChemRxiv: existing coverage of approximately 4+ mil-
-lion papers, with titles, abstracts, authors, PDF links, publication venues and citations where
+– arXiv, bioRxiv, medRxiv and ChemRxiv: existing coverage of approximately 4+ mil-lion papers, with titles, abstracts, authors, PDF links, publication venues and citations where
 available.
 – Conference proceedings and OpenReview: accepted-paper proceedings from around 20
 leading CS/ML conferences. Target comparisons include ICLR, NeurIPS, ICML, CVPR and
